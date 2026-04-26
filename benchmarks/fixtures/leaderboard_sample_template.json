@@ -1,0 +1,26 @@
+[
+  {
+    "_note": "Optional — ignored by the system. Use it to label the article for yourself.",
+    "url": "https://www.example.com/article/article-slug-here",
+    "text": "Paste the full article text here. If this field is present the system will NOT fetch the URL — it uses this text directly. Remove this field to have the system fetch the URL live.",
+    "manual_celebrities": [
+      { "name": "Celebrity Full Name", "category": "Film" },
+      { "name": "Another Person", "category": "Music" }
+    ]
+  },
+  {
+    "_note": "Example with a live URL fetch (no text field)",
+    "url": "https://www.example.com/article/live-fetch-example",
+    "manual_celebrities": [
+      { "name": "Some Politician", "category": "Politics" }
+    ]
+  },
+  {
+    "_note": "Supported category values: Film | Music | Sports | Politics | TV | Other",
+    "url": "https://www.example.com/article/categories-demo",
+    "text": "Sample text mentioning Virat Kohli who played a brilliant innings today.",
+    "manual_celebrities": [
+      { "name": "Virat Kohli", "category": "Sports" }
+    ]
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "run_at": "2026-04-26T10:54:47.248817",
+  "overall_precision": 0.6667,
+  "overall_recall": 1.0,
+  "overall_f1": 0.8,
+  "total_articles": 1,
+  "avg_latency_ms": 5919,
+  "p95_latency_ms": 5919,
+  "categories": [
+    {
+      "category": "Film",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "true_positives": 2,
+      "false_positives": 0,
+      "false_negatives": 0
+    }
+  ],
+  "per_article": [
+    {
+      "url": "https://www.pinkvilla.com/cinema/kiara-advanis-bodyguard-recalls-panic-after-fan-got-too-close-during-saraayah-pregnancy-sidharth-malhotra-was-afraid-1402559",
+      "true_positives": 2,
+      "false_positives": 1,
+      "false_negatives": 0,
+      "precision": 0.6667,
+      "recall": 1.0,
+      "f1": 0.8,
+      "latency_ms": 5919,
+      "predicted_names": [
+        {
+          "name": "Kiara Advani",
+          "category": "Film"
+        },
+        {
+          "name": "Sidharth Malhotra",
+          "category": "Film"
+        },
+        {
+          "name": "Zeeshan Qureshi",
+          "category": "Other"
+        }
+      ],
+      "expected_names": [
+        {
+          "name": "Kiara Advani",
+          "category": "Film"
+        },
+        {
+          "name": "Sidharth Malhotra",
+          "category": "Film"
+        }
+      ]
+    }
+  ]
+}
